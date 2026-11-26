@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "skip": "Skip to content",
+    "browse": "Browse",
+    "how": "How it works",
+    "faq": "FAQ",
+    "language": "Language",
+    "menu": "Menu"
+  },
+  "filters": {
+    "all": "All",
+    "featured": "Featured",
+    "priceAsc": "Price, low to high",
+    "priceDesc": "Price, high to low",
+    "rating": "Highest rated",
+    "price": "Price",
+    "anyPrice": "Any price",
+    "date": "Date",
+    "anyDate": "Any date",
+    "clear": "Clear filters",
+    "saved": "Saved"
+  },
+  "card": {
+    "details": "Details",
+    "addCart": "Add to cart",
+    "save": "Save"
+  },
+  "detail": {
+    "reviewsNote": "sample reviews",
+    "action": "Book a table",
+    "close": "Close"
+  },
+  "form": {
+    "title": "Book a table",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "date": "Preferred date (optional)",
+    "message": "Message",
+    "note": "Saved on this device only. Nothing is sent in this demo.",
+    "submit": "Save reservation",
+    "errName": "Enter your name.",
+    "errEmail": "Enter a valid email address."
+  },
+  "cart": {
+    "open": "Open cart",
+    "title": "Your cart",
+    "demoNote": "Demo checkout. No payment is taken.",
+    "doneTitle": "Demo order saved",
+    "doneBody": "Your demo order was saved in this browser. No payment was taken.",
+    "continue": "Continue browsing",
+    "empty": "Your cart is empty.",
+    "browse": "Browse the catalogue",
+    "total": "Total",
+    "checkout": "Place demo order",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "remove": "Remove item"
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "Are these real restaurants?",
+        "a": "No. All listings are sample data for demonstration, and ratings are labelled sample."
+      },
+      {
+        "q": "How does a reservation work?",
+        "a": "Open a restaurant and fill in the form with a date. The request is saved in your browser."
+      },
+      {
+        "q": "What do the price bands mean?",
+        "a": "The price on each card is a demo average per person for a main meal."
+      },
+      {
+        "q": "Can I save a restaurant for later?",
+        "a": "Yes. Use the heart on any card. Saved restaurants stay in your browser."
+      },
+      {
+        "q": "Do restaurants show opening hours?",
+        "a": "Yes. Hours appear in the details of each listing."
+      },
+      {
+        "q": "Is my reservation shared?",
+        "a": "No. Nothing leaves your device in this demo."
+      }
+    ]
+  },
+  "footer": {
+    "demo": "Demo project. Sample data only.",
+    "privacy": "Privacy policy",
+    "terms": "Terms",
+    "demo404": "Demo 404 page"
+  },
+  "legal": {
+    "privacyBody": "This is a demo project. It stores your language choice, favourites, cart and form entries in your browser only. No personal data is sent to any server.",
+    "termsBody": "This is a demo project with sample listings and demo prices. Nothing on this site is a real offer, a real booking or a real purchase."
+  },
+  "states": {
+    "loading": "Loading listings",
+    "emptyTitle": "No results match your filters",
+    "emptyBody": "Try a different search word, or clear the filters to see the full list again.",
+    "emptyAction": "Clear filters",
+    "saveError": "Saving failed. Your browser storage may be full or unavailable.",
+    "savedNote": "Requests saved on this device:"
+  },
+  "cookie": {
+    "title": "Cookies in this demo",
+    "body": "This demo stores preferences in your browser only. Accept to remember your choices on this device.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "toast": {
+    "addedCart": "Added to cart.",
+    "formSaved": "Saved on this device.",
+    "orderSaved": "Demo order saved."
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "body": "The link you followed is not part of this demo. Go back to the main page to continue browsing.",
+    "back": "Back to the main page"
+  },
+  "brand": {
+    "name": "TableScout"
+  },
+  "hero": {
+    "badge": "Demo platform",
+    "title": "Find a table worth sitting at",
+    "subtitle": "Search restaurants by cuisine, price and rating. Read sample reviews, open the details and book a table in a minute.",
+    "cta": "Find restaurants",
+    "proof": "Sample listings for demonstration. Ratings are labelled sample and reservations are saved on your device."
+  },
+  "tagline": "A good meal is a small celebration. Find the place, book the table, and enjoy the evening.",
+  "benefits": {
+    "title": "Why this works",
+    "items": [
+      "Filter by cuisine",
+      "Sample ratings to read",
+      "Reservations saved locally"
+    ],
+    "descs": [
+      "Italian, Levantine, Asian and more in one list.",
+      "Ratings are clearly labelled sample so you can see how reviews will look.",
+      "Your booking request is stored in your browser."
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      "Search and filter",
+      "Open the details",
+      "Book a table"
+    ],
+    "descs": [
+      "Narrow by cuisine, price or rating.",
+      "Read the sample reviews, hours and menu notes.",
+      "Pick a date in the form. It is saved on your device."
+    ]
+  },
+  "listings": {
+    "title": "Restaurants near you",
+    "subtitle": "Sample restaurants. Open one for details and the reservation form.",
+    "searchLabel": "Search listings",
+    "searchPlaceholder": "Search by name, place or keyword",
+    "results": "results"
+  },
+  "final": {
+    "title": "Hungry? Start with the list",
+    "body": "Filter by cuisine and rating, save favourites, and book a table when you are ready.",
+    "cta": "Find restaurants"
+  }
+}
