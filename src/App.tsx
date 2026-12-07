@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Clock, MapPin, Users } from '@phosphor-icons/react'
 import { dicts, getList, getText, loadLang, saveLang, type Lang } from './i18n'
-import { CookieBar, Faq, FinalCta, Header, LegalDialog, LeadForm, Pricing, SiteFooter, useLead } from './Shared'
+import { CookieBar, Faq, FinalCta, Header, LegalDialog, Pricing, SiteFooter, useLead } from './Shared'
 
 type Rest = { name: string; meta: string; price: string; photo: string }
 type Item = { title: string; text: string }
